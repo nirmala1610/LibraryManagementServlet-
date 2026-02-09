@@ -37,36 +37,36 @@ Server: Apache Tomcat
 IDE: Eclipse
 
 🗂️ Project Structure
-                    LibraryManagementSystem/
-                    │
-                    ├── src/main/java
-                    │   └── com.kce.boot
-                    │       ├── bean
-                    │       │   ├── AuthorBean.java
-                    │       │   └── BookBean.java
-                    │       │
-                    │       ├── dao
-                    │       │   ├── AuthorDAO.java
-                    │       │   └── BookDAO.java
-                    │       │
-                    │       ├── service
-                    │       │   └── Administrator.java
-                    │       │
-                    │       ├── servlets
-                    │       │   ├── MainServlet.java
-                    │       │   └── ViewServlet.java
-                    │       │
-                    │       └── util
-                    │           └── DBUtil.java
-                    │
-                    ├── src/main/webapp
-                    │   ├── AddBook.html
-                    │   ├── Menu.html
-                    │   ├── ViewBook.html
-                    │   ├── Failure.html
-                    │   ├── Invalid.html
-                    │
-                    └── README.md
+                                                                  LibraryManagementSystem/
+                                                                  │
+                                                                  ├── src/main/java
+                                                                  │   └── com.kce.boot
+                                                                  │       ├── bean
+                                                                  │       │   ├── AuthorBean.java
+                                                                  │       │   └── BookBean.java
+                                                                  │       │
+                                                                  │       ├── dao
+                                                                  │       │   ├── AuthorDAO.java
+                                                                  │       │   └── BookDAO.java
+                                                                  │       │
+                                                                  │       ├── service
+                                                                  │       │   └── Administrator.java
+                                                                  │       │
+                                                                  │       ├── servlets
+                                                                  │       │   ├── MainServlet.java
+                                                                  │       │   └── ViewServlet.java
+                                                                  │       │
+                                                                  │       └── util
+                                                                  │           └── DBUtil.java
+                                                                  │
+                                                                  ├── src/main/webapp
+                                                                  │   ├── AddBook.html
+                                                                  │   ├── Menu.html
+                                                                  │   ├── ViewBook.html
+                                                                  │   ├── Failure.html
+                                                                  │   ├── Invalid.html
+                                                                  │
+                                                                  └── README.md
 
 🧠 Layer Explanation
 🔹 Bean Layer
@@ -99,12 +99,7 @@ DBUtil – manages Oracle DB connection
 
 🗄️ Database Setup (Oracle)
 Book Table
-CREATE TABLE BOOK (
-    BOOK_ID NUMBER PRIMARY KEY,
-    TITLE VARCHAR2(100),
-    AUTHOR VARCHAR2(100),
-    PRICE NUMBER
-);
+Author Table
 
 🔌 JDBC Configuration
 
@@ -149,17 +144,8 @@ Minimal validation
 
 (Designed intentionally for learning purposes.)
 
-🌱 Future Enhancements
-
-Add update and delete book features
-
-Improve UI using CSS/Bootstrap
-
-Add form validations
-
-Implement login functionality
 
 👨‍💻 Author
 
-Eren
+Nirmaladevi S
 Java Web Development Learner 🚀

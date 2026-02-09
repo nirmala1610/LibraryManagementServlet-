@@ -1,0 +1,25 @@
+CREATE TABLE Author_Tbl(
+Author_code NUMBER(5) PRIMARY KEY,
+Author_name VARCHAR2(20) NOT NULL,
+Contact_no NUMBER(10)
+);
+
+INSERT INTO Author_Tbl(Author_code,Author_name,Contact_no)
+VALUES (1,'SteveJobs',9444261914);
+
+INSERT INTO Author_Tbl(Author_code,Author_name,Contact_no)
+VALUES (2,'Shanks',9444261916);
+
+INSERT INTO Author_Tbl(Author_code,Author_name,Contact_no)
+VALUES (3,'Yuno',9444261967);
+
+INSERT INTO Author_Tbl(Author_code,Author_name,Contact_no)
+VALUES (4,'JKRowling',9444267967);
+
+CREATE TABLE Book_Tbl(
+ISBN VARCHAR2(10) PRIMARY KEY,
+Book_title VARCHAR2(20) NOT NULL,
+Book_type CHAR(1),
+Author_code NUMBER(5) NOT NULL REFERENCES Author_Tbl(Author_code),
+Book_cost NUMBER(8,2) NOT NULL
+);

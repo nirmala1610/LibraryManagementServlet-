@@ -1,1 +1,165 @@
-# LibraryManagementServlet-
+📚 Library Management System (Servlet + JDBC + Oracle)
+
+A simple Java web application built using HTML, Java Servlets, JDBC, and Oracle Database.
+The project demonstrates a basic layered architecture with Beans, DAO, Service, and Servlet layers.
+
+This application provides minimal functionality focused on adding and viewing books.
+
+🎯 Project Objective
+
+To understand and implement:
+
+Java Servlets
+
+JDBC connectivity with Oracle
+
+MVC-style separation using DAO and Service layers
+
+Basic HTML–Servlet interaction
+
+🧩 Application Pages
+Page	Description
+Menu.html	Main menu page
+AddBook.html	Add new book details
+ViewBook.html	View all books
+Failure.html	Operation failure page
+Invalid.html	Invalid request page
+🛠️ Technologies Used
+
+Frontend: HTML
+
+Backend: Java Servlets
+
+Database: Oracle (JDBC)
+
+Server: Apache Tomcat
+
+IDE: Eclipse
+
+🗂️ Project Structure
+                    LibraryManagementSystem/
+                    │
+                    ├── src/main/java
+                    │   └── com.kce.boot
+                    │       ├── bean
+                    │       │   ├── AuthorBean.java
+                    │       │   └── BookBean.java
+                    │       │
+                    │       ├── dao
+                    │       │   ├── AuthorDAO.java
+                    │       │   └── BookDAO.java
+                    │       │
+                    │       ├── service
+                    │       │   └── Administrator.java
+                    │       │
+                    │       ├── servlets
+                    │       │   ├── MainServlet.java
+                    │       │   └── ViewServlet.java
+                    │       │
+                    │       └── util
+                    │           └── DBUtil.java
+                    │
+                    ├── src/main/webapp
+                    │   ├── AddBook.html
+                    │   ├── Menu.html
+                    │   ├── ViewBook.html
+                    │   ├── Failure.html
+                    │   ├── Invalid.html
+                    │
+                    └── README.md
+
+🧠 Layer Explanation
+🔹 Bean Layer
+
+BookBean, AuthorBean
+
+Used to store and transfer data
+
+🔹 DAO Layer
+
+BookDAO, AuthorDAO
+
+Handles all database operations
+
+🔹 Service Layer
+
+Administrator
+
+Contains business logic
+
+🔹 Servlet Layer
+
+MainServlet – handles main actions
+
+ViewServlet – retrieves and displays book data
+
+🔹 Utility
+
+DBUtil – manages Oracle DB connection
+
+🗄️ Database Setup (Oracle)
+Book Table
+CREATE TABLE BOOK (
+    BOOK_ID NUMBER PRIMARY KEY,
+    TITLE VARCHAR2(100),
+    AUTHOR VARCHAR2(100),
+    PRICE NUMBER
+);
+
+🔌 JDBC Configuration
+
+Oracle connection is handled in DBUtil.java:
+
+DriverManager.getConnection(
+    "jdbc:oracle:thin:@localhost:1521:XE",
+    "username",
+    "password"
+);
+
+
+Ensure:
+
+Oracle DB is running
+
+ojdbc driver is added to the project
+
+▶️ How to Run the Project
+
+Import project into Eclipse
+
+Add Oracle JDBC driver
+
+Configure Apache Tomcat
+
+Start the server
+
+Open browser and visit:
+
+http://localhost:8080/LibraryManagementSystem/Menu.html
+
+🚧 Limitations
+
+No authentication
+
+No CSS styling
+
+No update/delete functionality
+
+Minimal validation
+
+(Designed intentionally for learning purposes.)
+
+🌱 Future Enhancements
+
+Add update and delete book features
+
+Improve UI using CSS/Bootstrap
+
+Add form validations
+
+Implement login functionality
+
+👨‍💻 Author
+
+Eren
+Java Web Development Learner 🚀

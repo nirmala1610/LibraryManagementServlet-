@@ -132,6 +132,23 @@ Open browser and visit:
 
 http://localhost:8080/LibraryManagementSystem/Menu.html
 
+#Screenshots
+
+
+<img width="800" height="408" alt="image" src="https://github.com/user-attachments/assets/4bbd8e57-c352-465a-b817-c3be83dae41b" />
+
+
+<img width="762" height="440" alt="image" src="https://github.com/user-attachments/assets/1db5f0f5-83ac-48ec-a73e-d17910aeb302" />
+
+
+<img width="804" height="402" alt="image" src="https://github.com/user-attachments/assets/47c4a110-d16b-499a-b3fa-d8d11e608cb9" />
+
+
+<img width="773" height="404" alt="image" src="https://github.com/user-attachments/assets/9d8347b1-ee99-4f99-a185-c5ca8838d46d" />
+
+
+
+
 🚧 Limitations
 
 No authentication
